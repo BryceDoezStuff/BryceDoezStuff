@@ -3,7 +3,7 @@
 - 🌱 I’m currently learning Python and GDscript (Godot)
 - 💞️ I’m looking to collaborate on My game Dungeoneers
 - 📫 How to reach me You can reach me by my email (Brycek234@gmail.com)
-- 😄 Pronouns: He//They
+- 😄 Pronouns: He//Him
 - ⚡ Fun fact: Idk I just dont know
 
 <!---
